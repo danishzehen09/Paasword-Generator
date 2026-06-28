@@ -1,7 +1,7 @@
 # 🔐 Custom Password Generator
 
 A clean, responsive web application designed to help users generate strong, secure, and randomized passwords instantly based on their specific security needs.
-
+[view live demo] (https://mohd-danish09.github.io/Paasword-Generator/)
 ---
 
 ## 📌 Overview
